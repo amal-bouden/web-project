@@ -74,7 +74,7 @@
                     <p>Sahloul Sousse Tunisia</p>
                     <h5>School</h5>
                     <p style="display: flex; align-items: center; gap: 0.5rem;">
-                        <a href="http://www.eniso.rnu.tn" target="_blank" style="display: flex; align-items: center;">
+                        <a href="https://eniso.rnu.tn" target="_blank" style="display: flex; align-items: center;">
                             <img src="./images/image.png" alt="ENISO" style="width: 24px; height: 24px; object-fit: contain; cursor: pointer; transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
                         </a>
                         ENISO
@@ -234,29 +234,29 @@
     <script src="app.js"></script>
     
     <script>
-        // Dialogue au chargement de la page
+        // loading dialog interactions
         window.addEventListener('load', function() {
-            // 1. Prompt pour demander le nom
-            let userName = prompt("Veuillez entrer votre nom:");
+            // 1. name prompt
+            let userName = prompt("Please enter your name:");
             
-            // Vérifier si l'utilisateur a entré un nom
+            // name entered check
             if (userName && userName.trim() !== "") {
-                // 2. Alert pour saluer l'utilisateur
+                // 2. Greet the user
                 alert("Hello " + userName + "!");
                 
-                // Mettre à jour le nom dans la page
+                // update name in profile section
                 document.getElementById('userName').textContent = userName;
                 
-                // 3. Confirm pour sauvegarder le mot de passe
-                let savePassword = confirm("Voulez-vous sauvegarder votre mot de passe?");
+                // 3. Password save confirmation
+                let savePassword = confirm("Do you want to save your password?");
                 
                 if (savePassword) {
-                    alert("Mot de passe sauvegardé avec succès!");
+                    alert("Password saved successfully.");
                 } else {
-                    alert("Mot de passe non sauvegardé.");
+                    alert("Password not saved.");
                 }
             } else {
-                alert("Hello Visiteur!");
+                alert("Hello Visitor!");
             }
         });
     </script>
